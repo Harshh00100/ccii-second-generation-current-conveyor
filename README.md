@@ -116,6 +116,3 @@ Post-layout frequency response showing voltage gain bandwidth of **2.051 GHz**.
 
 `Cadence Virtuoso` · `Spectre Simulator` · `45nm CMOS Technology` · `DRC/LVS/PEX`
 
----
-
-*Part of an ongoing portfolio of analog IC design work. See also: [CMOS OTA — Process Node Scaling](#) for a related project.*

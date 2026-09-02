@@ -18,7 +18,7 @@ A current conveyor is a versatile analog building block used in signal processin
 | Capacitance at port Y (at 10⁵ Hz) | ~19.3 pF | — |
 | Impedance at port Z | 188.698 kΩ | — |
 | Gain bandwidth | 2.140 GHz | 2.051 GHz |
-| Layout area | — | 67.760875 µm² |
+| Layout area |  67.760875 | 67.760875 µm² |
 
 ## Design Flow & Results
 
